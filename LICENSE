@@ -1,0 +1,30 @@
+Foldernaut End-User License
+Copyright (c) 2026 Julian Hackh. All rights reserved.
+
+1. Grant of use
+   You may download the Foldernaut binary releases published in this repository and install
+   and use them on any number of Macs that you own or control, free of charge, for private
+   and commercial purposes.
+
+2. Restrictions
+   Foldernaut (program, icon, texts and documentation) is protected by copyright. Except as
+   granted above, or with the express written permission of the copyright holder, you may not
+   copy, modify, decompile, disassemble or reverse engineer (except where mandatory law permits),
+   rent, sell, sublicense or redistribute the software or any part of it. Linking to this
+   repository is permitted.
+
+3. No warranty
+   The software is provided "as is", without warranty of any kind, express or implied,
+   including but not limited to the warranties of merchantability, fitness for a particular
+   purpose and non-infringement.
+
+4. Limitation of liability
+   To the extent permitted by law, the copyright holder is not liable for any damages arising
+   from the use of the software, in particular data loss resulting from file operations
+   (copy, move, delete, rename, Git actions). Back up important data. Liability for intent,
+   gross negligence, injury to life, body or health, and under mandatory statutory provisions
+   remains unaffected.
+
+5. Third-party components
+   Foldernaut includes the Sparkle update framework (https://sparkle-project.org), which is
+   licensed under the MIT License by its respective authors.
