@@ -9,7 +9,7 @@ This repository only hosts the public releases of Foldernaut and the update feed
 ## Download
 
 <!-- download:start -->
-**[Download Foldernaut 1.0.0](https://juljul92.github.io/foldernaut-releases/downloads/Foldernaut-1.0.0.dmg)** · macOS 14.0 or later · 6.7 MB
+**[Download Foldernaut 1.0.0](https://github.com/JulHa-codes/foldernaut-releases/releases/download/v1.0.0/Foldernaut-1.0.0.dmg)** · macOS 14.0 or later · 6.7 MB
 
 SHA-256: `33d72b5492ee29f10bd784be7d35e5ef350e9caa78397d596e68b8f65f73ab1a`
 <!-- download:end -->
@@ -41,7 +41,7 @@ To update manually, quit Foldernaut and replace the copy in Applications. Settin
 
 ## Automatic updates
 
-Foldernaut checks for updates automatically using [Sparkle](https://sparkle-project.org). You can also choose **Foldernaut → Check for Updates …**. The update feed is [`appcast.xml`](appcast.xml); every update is verified with an EdDSA signature before it is installed.
+Foldernaut checks for updates automatically using [Sparkle](https://sparkle-project.org). You can also choose **Foldernaut → Check for Updates …**. The update feed is the `appcast.xml` attached to the [latest release](../../releases/latest); every update is verified with an EdDSA signature before it is installed.
 
 ## Support
 
