@@ -14,8 +14,10 @@ This repository only hosts the public releases of Foldernaut and the update feed
 SHA-256: `1cd3007d97e1df6cea64479e37b8d26ced57ef0a43a395001aa76c4d78f67f5f`
 <!-- download:end -->
 
-**<!-- download-windows:start -->
-**[Download Foldernaut 1.0.0](https://github.com/JulHa-codes/foldernaut-releases/releases/download/v1.0.0/Foldernaut-1.0.0-Setup-x64.exe)
+<!-- download-windows:start -->
+**[Download Foldernaut 1.0.1 for Windows](https://github.com/JulHa-codes/foldernaut-releases/releases/download/v1.0.1/Foldernaut-1.0.1-Setup-x64.exe)** · Windows 10 (1809) or later, x64 · 44,0 MB
+
+SHA-256: `4d25e482170228791736660b39444d62e3afc56b7613b49a3971b1ffe975d78a`
 <!-- download-windows:end -->
 
 All published versions are in [`downloads`](downloads).
