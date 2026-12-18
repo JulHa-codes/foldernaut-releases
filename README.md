@@ -9,9 +9,9 @@ This repository only hosts the public releases of Foldernaut and the update feed
 ## Download
 
 <!-- download:start -->
-**[Download Foldernaut 1.0.0](https://github.com/JulHa-codes/foldernaut-releases/releases/download/v1.0.0/Foldernaut-1.0.0.dmg)** · macOS 14.0 or later · 6.7 MB
+**[Download Foldernaut 1.0.1](https://github.com/JulHa-codes/foldernaut-releases/releases/download/v1.0.1/Foldernaut-1.0.1.dmg)** · macOS 14.0 or later · 7.3 MB
 
-SHA-256: `cc24461b2406104ac05590c07ac886ce36eb3d9b9add1f3ee5a06bc3c212e601`
+SHA-256: `1cd3007d97e1df6cea64479e37b8d26ced57ef0a43a395001aa76c4d78f67f5f`
 <!-- download:end -->
 
 **<!-- download-windows:start -->
